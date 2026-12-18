@@ -1,0 +1,36 @@
+{
+    "department": "M.E. Computer Science and Engineering",
+    "faculty": [
+        {
+            "aicte": "1-9515970509",
+            "aufin": "2684771985",
+            "name": "SATHYAPRAKASH P",
+            "designation": "Associate Professor",
+            "photo": "assets/faculty/ME-CSE/SATHYAPRAKASH.png"
+        },
+        {
+            "aicte": "1-749205034",
+            "aufin": "2675151987",
+            "name": "MANIMEKALAI JAYAKUMAR",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-CSE/MANIMEGALAI.jpg"
+        },
+        {
+            "aicte": "1-2961268167",
+            "aufin": "2686061991",
+            "name": "PADMAPRIYA G",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-CSE/PADMAPRIYA.jpg"
+        },
+        {
+            "aicte": "1-9320964011",
+            "aufin": "2658691993",
+            "name": "SARMILA BOOPATHI",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-CSE/SHARMILA.jpg"
+        }
+        
+         
+      
+    ]
+}

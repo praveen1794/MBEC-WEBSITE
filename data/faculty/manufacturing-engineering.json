@@ -1,0 +1,39 @@
+{
+  "department": "M.E. Manufacturing Engineering",
+  "slug": "manufacturing-engineering",
+  "page": "department-me-manufacturing-engineering.html",
+  "source_department_label": "M.E. Manufacturing Engineering",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-10677956728",
+      "au_fin": "2634361979",
+      "name": "SARAVANAN P",
+      "designation": "Principal",
+      "role": "",
+      "department": "M.E. Manufacturing Engineering",
+      "photo": "assets/images/departments/manufacturing-engineering/faculty/saravanan-p.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-3194020116",
+      "au_fin": "2681031993",
+      "name": "SATHISHKUMAR S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. Manufacturing Engineering",
+      "photo": "assets/images/departments/manufacturing-engineering/faculty/sathishkumar-s.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-9528872196",
+      "au_fin": "2661651986",
+      "name": "RAMKUMAR R",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. Manufacturing Engineering",
+      "photo": "assets/images/departments/manufacturing-engineering/faculty/ramkumar-r.jpg"
+    }
+  ]
+}

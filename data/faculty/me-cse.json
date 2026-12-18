@@ -1,0 +1,49 @@
+{
+  "department": "M.E. Computer Science and Engineering",
+  "slug": "me-cse",
+  "page": "department-me-cse.html",
+  "source_department_label": "M.E. Computer Science and Engineering",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-9515970509",
+      "au_fin": "2684771985",
+      "name": "SATHYAPRAKASH P",
+      "designation": "Associate Professor",
+      "role": "HOD",
+      "department": "M.E. Computer Science and Engineering",
+      "photo": "assets/images/departments/me-cse/faculty/sathyaprakash-p.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-749205034",
+      "au_fin": "2675151987",
+      "name": "MANIMEKALAI JAYAKUMAR",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. Computer Science and Engineering",
+      "photo": "assets/images/departments/me-cse/faculty/manimekalai-jayakumar.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-2961268167",
+      "au_fin": "2686061991",
+      "name": "PADMAPRIYA G",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. Computer Science and Engineering",
+      "photo": "assets/images/departments/me-cse/faculty/padmapriya-g.jpg"
+    },
+    {
+      "sno": 4,
+      "aicte_no": "1-9320964011",
+      "au_fin": "2658691993",
+      "name": "SARMILA BOOPATHI",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. Computer Science and Engineering",
+      "photo": "assets/images/departments/me-cse/faculty/sarmila-boopathi.jpg"
+    }
+  ]
+}

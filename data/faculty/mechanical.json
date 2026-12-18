@@ -1,0 +1,89 @@
+{
+  "department": "Mechanical Engineering",
+  "slug": "mechanical",
+  "page": "department-mech.html",
+  "source_department_label": "Mechanical Engineering",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-3644699574",
+      "au_fin": "2692731979",
+      "name": "SURESH BABU K",
+      "designation": "Assistant Professor",
+      "role": "HOD",
+      "department": "Mechanical Engineering",
+      "photo": "assets/images/departments/mechanical/faculty/suresh-babu-k.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-2186658456",
+      "au_fin": "2635581985",
+      "name": "PALANISAMY S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Mechanical Engineering",
+      "photo": "assets/images/departments/mechanical/faculty/palanisamy-s.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-43372787494",
+      "au_fin": "2686891970",
+      "name": "BASKARAN M",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Mechanical Engineering",
+      "photo": "assets/images/departments/mechanical/faculty/baskaran-m.jpg"
+    },
+    {
+      "sno": 4,
+      "aicte_no": "1-2947066071",
+      "au_fin": "2623781975",
+      "name": "KRISHNAKUMAR G",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Mechanical Engineering",
+      "photo": "assets/images/departments/mechanical/faculty/krishnakumar-g.jpg"
+    },
+    {
+      "sno": 5,
+      "aicte_no": "1-7360774797",
+      "au_fin": "2677021992",
+      "name": "VELMURUGAN P",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Mechanical Engineering",
+      "photo": "assets/images/departments/mechanical/faculty/velmurugan-p.jpg"
+    },
+    {
+      "sno": 6,
+      "aicte_no": "1-3189238711",
+      "au_fin": "2639751986",
+      "name": "MUTHUVEL M",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Mechanical Engineering",
+      "photo": "assets/images/departments/mechanical/faculty/muthuvel-m.jpg"
+    },
+    {
+      "sno": 7,
+      "aicte_no": "1-4557495039",
+      "au_fin": "2667381989",
+      "name": "KANAGARAJ G",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Mechanical Engineering",
+      "photo": "assets/images/departments/mechanical/faculty/kanagaraj-g.jpg"
+    },
+    {
+      "sno": 8,
+      "aicte_no": "1-7459103757",
+      "au_fin": "2674151995",
+      "name": "KABILARASU P",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Mechanical Engineering",
+      "photo": "assets/images/departments/mechanical/faculty/kabilarasu-p.jpg"
+    }
+  ]
+}

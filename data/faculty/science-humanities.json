@@ -1,0 +1,179 @@
+{
+  "department": "Science and Humanities",
+  "slug": "science-humanities",
+  "page": "department-science-humanities.html",
+  "source_department_label": "Science & Humanities",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-750681144",
+      "au_fin": "2675351980",
+      "name": "Mr. P. MARIYAPPAN",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/p-mariyappan.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-1480965597",
+      "au_fin": "2659791979",
+      "name": "Mr. P. PANDIYAN",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/p-pandiyan.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-1480966287",
+      "au_fin": "2647151977",
+      "name": "Mr.P. KALIDOSS",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/p-kalidoss.jpg"
+    },
+    {
+      "sno": 4,
+      "aicte_no": "1-44721284816",
+      "au_fin": "2622091998",
+      "name": "Mr. KANAGARAJ G",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/kanagaraj-g.jpg"
+    },
+    {
+      "sno": 5,
+      "aicte_no": "1-44719749878",
+      "au_fin": "2634871994",
+      "name": "Dr.M. RUTHARA",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/m-ruthara.jpg"
+    },
+    {
+      "sno": 6,
+      "aicte_no": "1-11314851802",
+      "au_fin": "2695631983",
+      "name": "Mrs.P. SHANMUGAPRIYA",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/p-shanmugapriya.jpg"
+    },
+    {
+      "sno": 7,
+      "aicte_no": "1-7497735601",
+      "au_fin": "2655221986",
+      "name": "Dr.T. CHANDRASEKARAN",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/t-chandrasekaran.jpg"
+    },
+    {
+      "sno": 8,
+      "aicte_no": "1-3196357321",
+      "au_fin": "2669481991",
+      "name": "Mrs.A. SUDHA",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/a-sudha.jpg"
+    },
+    {
+      "sno": 9,
+      "aicte_no": "1-47698778460",
+      "au_fin": "2664061981",
+      "name": "Mr.R.RAJA",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/r-raja.jpg"
+    },
+    {
+      "sno": 10,
+      "aicte_no": "1-47698778452",
+      "au_fin": "2646101985",
+      "name": "Dr. N. PRAKASH",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/n-prakash.jpg"
+    },
+    {
+      "sno": 11,
+      "aicte_no": "1-44110625819",
+      "au_fin": "2670621992",
+      "name": "Dr.K. SUDHAKAR",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/k-sudhakar.jpg"
+    },
+    {
+      "sno": 12,
+      "aicte_no": "1-3203419921",
+      "au_fin": "2667281990",
+      "name": "Mr. E. SASIKUMAR",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/e-sasikumar.jpg"
+    },
+    {
+      "sno": 13,
+      "aicte_no": "1-43372787451",
+      "au_fin": "2640591987",
+      "name": "Mrs. M. SUGANTHI",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/m-suganthi.jpg"
+    },
+    {
+      "sno": 14,
+      "aicte_no": "1-44744492921",
+      "au_fin": "2653341999",
+      "name": "Ms. R. VISHNUPRIYA",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/r-vishnupriya.jpg"
+    },
+    {
+      "sno": 15,
+      "aicte_no": "1-47698778487",
+      "au_fin": "2690101980",
+      "name": "Mr.S. VIGNESH",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/s-vignesh.jpg"
+    },
+    {
+      "sno": 16,
+      "aicte_no": "1-47692519891",
+      "au_fin": "2637081982",
+      "name": "SIVAKUMAR K",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/sivakumar-k.jpg"
+    },
+    {
+      "sno": 17,
+      "aicte_no": "1-47698778494",
+      "au_fin": "2649991985",
+      "name": "KANDEEPAN K",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Science and Humanities",
+      "photo": "assets/images/departments/science-humanities/faculty/kandeepan-k.jpg"
+    }
+  ]
+}

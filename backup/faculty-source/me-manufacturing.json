@@ -1,0 +1,30 @@
+{
+    "department": "M.E. Manufacturing Engineering",
+    "faculty": [
+        {
+            "aicte": "1-10677956728",
+            "aufin": "2634361979",
+            "name": "SARAVANAN P",
+            "designation": "Principal",
+            "photo": "assets/faculty/ME-MANUFACTURING/SARAVANAN.png"
+        },
+        {
+            "aicte": "1-3194020116",
+            "aufin": "2681031993",
+            "name": "SATHISHKUMAR S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-MANUFACTURING/SATHISH.jpg"
+        },
+        {
+            "aicte": "1-9528872196",
+            "aufin": "2661651986",
+            "name": "RAMKUMAR R",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-MANUFACTURING/RAM.jpg"
+        }
+        
+        
+         
+      
+    ]
+}

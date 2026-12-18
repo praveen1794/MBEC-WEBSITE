@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><title>MBEC</title>
+  <circle cx="8" cy="8" r="8" fill="#203A72"/>
+  <circle cx="8" cy="8" r="5.9" fill="#fff" stroke="#F5B01F" stroke-width="1.5"/>
+  <path d="M7.1 10V4.6L8 3.4l.9 1.2V10z" fill="#203A72"/>
+  <path d="M3.4 12.2V9.6L5.2 8.6v.9l1.6-.9V9.6h5.8v2.6z" fill="#203A72"/>
+  <circle cx="8" cy="3" r=".95" fill="#F5B01F"/>
+</svg>

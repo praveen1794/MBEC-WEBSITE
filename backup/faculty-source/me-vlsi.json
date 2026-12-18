@@ -1,0 +1,36 @@
+{
+    "department": "M.E. VLSI Engineering",
+    "faculty": [
+        {
+            "aicte": "1-3714476934",
+            "aufin": "1-445273091",
+            "name": "Dr.SOMU K",
+            "designation": "Professor",
+            "photo": "assets/faculty/ME-VLSI/SOMU.jpg"
+        },
+        {
+            "aicte": "1-443255163",
+            "aufin": "2631811987",
+            "name": "SURESH V",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-VLSI/SURESH.jpg"
+        },
+        {
+            "aicte": "1-43704191967",
+            "aufin": "2659041986",
+            "name": "ASHA V.K",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-VLSI/ASHA.jpg"
+        },
+        {
+            "aicte": "1-44722677416",
+            "aufin": "2670441991",
+            "name": "ANANTHI M",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-VLSI/ANANTHI.jpg"
+        }
+        
+         
+      
+    ]
+}

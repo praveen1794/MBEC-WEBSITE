@@ -1,0 +1,49 @@
+{
+  "department": "M.E. Power Systems Engineering",
+  "slug": "power-systems-engineering",
+  "page": "department-me-power-systems-engineering.html",
+  "source_department_label": "M.E. Power Systems Engineering",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-10576386091",
+      "au_fin": "2613841985",
+      "name": "SUMAN M",
+      "designation": "Associate Professor",
+      "role": "",
+      "department": "M.E. Power Systems Engineering",
+      "photo": "assets/images/departments/power-systems-engineering/faculty/suman-m.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-1474459935",
+      "au_fin": "2682081985",
+      "name": "VASANTH M",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. Power Systems Engineering",
+      "photo": "assets/images/departments/power-systems-engineering/faculty/vasanth-m.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-4535075514",
+      "au_fin": "2626001989",
+      "name": "GOMATHI S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. Power Systems Engineering",
+      "photo": "assets/images/departments/power-systems-engineering/faculty/gomathi-s.jpg"
+    },
+    {
+      "sno": 4,
+      "aicte_no": "1-43698854368",
+      "au_fin": "2691471985",
+      "name": "HARITHA S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. Power Systems Engineering",
+      "photo": "assets/images/departments/power-systems-engineering/faculty/haritha-s.jpg"
+    }
+  ]
+}

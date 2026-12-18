@@ -1,0 +1,109 @@
+{
+  "department": "Electrical and Electronics Engineering",
+  "slug": "eee",
+  "page": "department-eee.html",
+  "source_department_label": " Electrical & Electronics",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-47692410562",
+      "au_fin": "2664181987",
+      "name": "ANANDHARAJA DURAISAMY",
+      "designation": "Assistant Professor",
+      "role": "HOD",
+      "department": "Electrical and Electronics Engineering",
+      "photo": "assets/images/departments/eee/faculty/anandharaja-duraisamy.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-445273099",
+      "au_fin": "2680491984",
+      "name": "VIJAYABASKAR P",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electrical and Electronics Engineering",
+      "photo": "assets/images/departments/eee/faculty/vijayabaskar-p.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-2955405046",
+      "au_fin": "2627281977",
+      "name": "SURESHKUMAR R",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electrical and Electronics Engineering",
+      "photo": "assets/images/departments/eee/faculty/sureshkumar-r.jpg"
+    },
+    {
+      "sno": 4,
+      "aicte_no": "1-3614235910",
+      "au_fin": "2626411986",
+      "name": "PANDIYAN S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electrical and Electronics Engineering",
+      "photo": "assets/images/departments/ece/faculty/pandiyan-s.jpg"
+    },
+    {
+      "sno": 5,
+      "aicte_no": "1-9314695631",
+      "au_fin": "2672531990",
+      "name": "RAJESH BALUSAMY",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electrical and Electronics Engineering",
+      "photo": "assets/images/departments/eee/faculty/rajesh-balusamy.jpg"
+    },
+    {
+      "sno": 6,
+      "aicte_no": "1-11309445702",
+      "au_fin": "2687601995",
+      "name": "FARZANA B",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electrical and Electronics Engineering",
+      "photo": "assets/images/departments/eee/faculty/farzana-b.jpg"
+    },
+    {
+      "sno": 7,
+      "aicte_no": "1-43371425891",
+      "au_fin": "2674281994",
+      "name": "SUGANYA V",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electrical and Electronics Engineering",
+      "photo": "assets/images/departments/eee/faculty/suganya-v.jpg"
+    },
+    {
+      "sno": 8,
+      "aicte_no": "1-44722677734",
+      "au_fin": "2683991999",
+      "name": "THIRUVENGADARAMANAN S P",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electrical and Electronics Engineering",
+      "photo": "assets/images/departments/eee/faculty/thiruvengadaramanan-s-p.jpg"
+    },
+    {
+      "sno": 9,
+      "aicte_no": "1-44735841594",
+      "au_fin": "2662091991",
+      "name": "KURALARASAN ARUMUGAM",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electrical and Electronics Engineering",
+      "photo": "assets/images/departments/eee/faculty/kuralarasan-arumugam.jpg"
+    },
+    {
+      "sno": 10,
+      "aicte_no": "1-47938466672",
+      "au_fin": "271449199",
+      "name": "JAYABARATHI J",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electrical and Electronics Engineering",
+      "photo": "assets/images/departments/eee/faculty/jayabarathi-j.jpg"
+    }
+  ]
+}

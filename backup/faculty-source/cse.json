@@ -1,0 +1,138 @@
+{
+    "department": "Computer Science & Engineering",
+    "faculty": [
+        {
+            "aicte": "1-443769544",
+            "aufin": "2620661983",
+            "name": "KHADIRKUMAR NALLATHAMBI",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/KHADIR.jpg"
+        },
+        {
+            "aicte": "1-43371121121",
+            "aufin": "2637321993",
+            "name": "SUGANYA T",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/SUGANYA.jpg"
+        },
+        {
+            "aicte": "1-43370989787",
+            "aufin": "2625601995",
+            "name": "SRIDEVI JAYABALAN",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/SRIDEVI.jpg"
+        },
+        {
+            "aicte": "1-44081833885",
+            "aufin": "2661191999",
+            "name": "MONISHA BALU",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/MONISHA.jpg"
+        },
+        {
+            "aicte": "1-44122141261",
+            "aufin": "2645441992",
+            "name": "ABIRAMI NATARAJAN",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/ABIRAMI.jpg"
+        },
+        {
+            "aicte": "1-44725166200",
+            "aufin": "2680741993",
+            "name": "PUSHPALATHA A",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/PUSHPALATHA.jpg"
+        },
+         {
+            "aicte": "1-44747042191",
+            "aufin": "2626071993",
+            "name": "SARANYA R",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/SARANYA R.jpg"
+        },
+         {
+            "aicte": "1-44813240345",
+            "aufin": "2698201991",
+            "name": "SWETHA GOPAL",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/SWETHA.jpg"
+        },
+        {
+            "aicte": "1-44821184232",
+            "aufin": "2693631985",
+            "name": "M R SHIFA BEGUM",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/SHIFABAGAM.jpg"
+        },
+        {
+            "aicte": "1-44821183964",
+            "aufin": "2697421994",
+            "name": "PRAVEENKUMAR G",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/PRAVEENKUMAR.png"
+        },
+        {
+            "aicte": "1-4525772554",
+            "aufin": "2650931992",
+            "name": "SANGEETHA P",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/SANGEETHA.jpg"
+        },
+        {
+            "aicte": "1-44748235281",
+            "aufin": "2678691995",
+            "name": "PRIYANKA C",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/PRIYANKA.jpg"
+        },
+        {
+            "aicte": "1-46647482843",
+            "aufin": "2635781988",
+            "name": "SATHISHKUMAR S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/SATHISHKUMAR.jpg"
+        },
+        {
+            "aicte": "1-47081800433",
+            "aufin": "2638681989",
+            "name": "SIBIYA ILANCHEZHIAN",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/SIBIYA.png"
+        },
+        {
+            "aicte": "1-11310740092",
+            "aufin": "2690101980",
+            "name": "SASIKUMAR P",
+            "designation": "Associate Professor",
+            "photo": "assets/faculty/cse/SASIKUMAR.jpg"
+        },
+        {
+            "aicte": "1-47699499740",
+            "aufin": "2653861994",
+            "name": "SARANYA M",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/SARANYA M.jpg"
+        },
+        {
+            "aicte": "1-47698778573",
+            "aufin": "2650471987",
+            "name": "VANAJA J",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/VANAJA.jpg"
+        },
+        {
+            "aicte": "1-47701530952",
+            "aufin": "2652711991",
+            "name": "SASIKALA BOOPATHI",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/SASIKALA.jpg"
+        },
+        {
+            "aicte": "1-47699499732",
+            "aufin": "2678851990",
+            "name": "RAMYA R",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/cse/RAMYA.jpg"
+        }
+    ]
+}

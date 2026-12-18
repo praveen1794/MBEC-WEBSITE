@@ -1,0 +1,64 @@
+{
+    "department": "Mechanical Engineering",
+    "faculty": [
+        {
+            "aicte": "1-2186658456",
+            "aufin": "2635581985",
+            "name": "PALANISAMY S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/MECH/PALANISAMY.jpg"
+        },
+        {
+            "aicte": "1-43372787494",
+            "aufin": "2686891970",
+            "name": "BASKARAN M",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/MECH/BASKAR.png"
+        },
+        {
+            "aicte": "1-2947066071",
+            "aufin": "2623781975",
+            "name": "KRISHNAKUMAR G",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/MECH/KRISHNAKUMAR.jpg"
+        },
+        {
+            "aicte": "1-3644699574",
+            "aufin": "2692731979",
+            "name": "SURESH BABU K",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/MECH/SURESHBABU.png"
+        },
+        {
+            "aicte": "1-7360774797",
+            "aufin": "2677021992",
+            "name": "VELMURUGAN P",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/MECH/VELMURUGAN.jpg"
+        },
+        {
+            "aicte": "1-3189238711",
+            "aufin": "2639751986",
+            "name": "MUTHUVEL M",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/MECH/MUTHUVEL.jpg"
+        },
+        {
+            "aicte": "1-4557495039",
+            "aufin": "2667381989",
+            "name": "KANAGARAJ G",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/MECH/KANAGARAJ.jpg"
+        },
+        {
+            "aicte": "1-7459103757",
+            "aufin": "2674151995",
+            "name": "KABILARASU P",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/MECH/KABILARASU.jpg"
+        }
+        
+         
+      
+    ]
+}

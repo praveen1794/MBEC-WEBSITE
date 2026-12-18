@@ -1,0 +1,36 @@
+{
+    "department": "M.E. Structural Engineering",
+    "faculty": [
+        {
+            "aicte": "1-3714476934",
+            "aufin": "2695591990",
+            "name": "Dr.YOGANANTHAM CHINNASAMY",
+            "designation": "Associate Professor",
+            "photo": "assets/faculty/ME-STRUCTURAL/YOGANANTHAM.jpg"
+        },
+        {
+            "aicte": "1-2495949534",
+            "aufin": "2667951989",
+            "name": "ASHOK PONNUVEL",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-STRUCTURAL/ASHOK.jpg"
+        },
+        {
+            "aicte": "1-47948714272",
+            "aufin": "2777041992",
+            "name": "RAM KUMAR R",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-STRUCTURAL/RAMKUMAR.jpg"
+        },
+        {
+            "aicte": "1-9504966942",
+            "aufin": "2795951996",
+            "name": "SANKAR S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-STRUCTURAL/SANKAR.jpg"
+        }
+        
+         
+      
+    ]
+}

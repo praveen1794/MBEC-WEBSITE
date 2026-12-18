@@ -1,0 +1,58 @@
+{
+    "department": "General Engineering",
+    "faculty": [
+        {
+            "aicte": "1-43354693646",
+            "aufin": "2643631998",
+            "name": "TAMILMOZHI R",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/GENERAL/TAMILMOZHI.jpg"
+        },
+        {
+            "aicte": "1-445665367",
+            "aufin": "2661421987",
+            "name": "MOHANRAJ G",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/GENERAL/MOHANRAJ.jpg"
+        },
+        {
+            "aicte": "1-4966481112",
+            "aufin": "2699691993",
+            "name": "VANITHA C",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/GENERAL/VANITHA.jpg"
+        },
+        {
+            "aicte": "1-445415561",
+            "aufin": "2644201985",
+            "name": "ELAVARASAN ASOKAN",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/GENERAL/ELAVARASAN.jpg"
+        },
+        {
+            "aicte": "1-44079577471",
+            "aufin": "2635941995",
+            "name": "SHANMUGAPRIYA M",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/GENERAL/SHANMUAPRIYA.png"
+        },
+        {
+            "aicte": "1-47938466683",
+            "aufin": "2776721994",
+            "name": "NATHIYA K",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/GENERAL/NATHIYA.jpg"
+        },
+        {
+            "aicte": "1-44739186307",
+            "aufin": "2623531987",
+            "name": "ELAKKIYA S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/GENERAL/ELAKIYA.png"
+        }
+        
+        
+         
+      
+    ]
+}

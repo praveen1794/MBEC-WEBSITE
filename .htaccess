@@ -1,0 +1,27 @@
+# HostGator / Apache settings
+ErrorDocument 404 /404.html
+AddType application/json .json
+Options -Indexes
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Force HTTPS (enable after SSL is active in cPanel)
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  RewriteRule ^_build/ - [F,L]
+  # MBA was withdrawn (Dec 2026): old MBA links go to the M.E. CSE department
+  RewriteRule ^department-mba\.html$ /department-me-cse.html [R=301,L]
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  # faculty data changes often: short cache so updates appear quickly
+  ExpiresByType application/json "access plus 10 minutes"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+</IfModule>

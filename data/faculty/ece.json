@@ -1,0 +1,99 @@
+{
+  "department": "Electronics and Communication Engineering",
+  "slug": "ece",
+  "page": "department-ece.html",
+  "source_department_label": " Electronics & Communication",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-43371699760",
+      "au_fin": "2619891996",
+      "name": "NIVETHA K",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electronics and Communication Engineering",
+      "photo": "assets/images/departments/ece/faculty/nivetha-k.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-1555823443",
+      "au_fin": "2637781988",
+      "name": "REVATHI S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electronics and Communication Engineering",
+      "photo": "assets/images/departments/ece/faculty/revathi-s.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-4965091275",
+      "au_fin": "2633031991",
+      "name": "ARTHI K",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electronics and Communication Engineering",
+      "photo": "assets/images/departments/ece/faculty/arthi-k.jpg"
+    },
+    {
+      "sno": 4,
+      "aicte_no": "1-3614235910",
+      "au_fin": "2626411986",
+      "name": "PANDIYAN S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electronics and Communication Engineering",
+      "photo": "assets/images/departments/ece/faculty/pandiyan-s.jpg"
+    },
+    {
+      "sno": 5,
+      "aicte_no": "1-7446743215",
+      "au_fin": "2615941982",
+      "name": "SARAVANAKUMAR P",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electronics and Communication Engineering",
+      "photo": "assets/images/departments/ece/faculty/saravanakumar-p.jpg"
+    },
+    {
+      "sno": 6,
+      "aicte_no": "1-43704191901",
+      "au_fin": "2642071991",
+      "name": "DHIVYA R",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electronics and Communication Engineering",
+      "photo": "assets/images/departments/ece/faculty/dhivya-r.jpg"
+    },
+    {
+      "sno": 7,
+      "aicte_no": "1-43371700173",
+      "au_fin": "2683801998",
+      "name": "GOMATHI S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electronics and Communication Engineering",
+      "photo": "assets/images/departments/ece/faculty/gomathi-s.jpg"
+    },
+    {
+      "sno": 8,
+      "aicte_no": "1-43371699572",
+      "au_fin": "2626151993",
+      "name": "MAYEEL A",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electronics and Communication Engineering",
+      "photo": "assets/images/departments/ece/faculty/mayeel-a.jpg"
+    },
+    {
+      "sno": 9,
+      "aicte_no": "1-3552456706",
+      "au_fin": "2627421991",
+      "name": "MURUGESAN S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Electronics and Communication Engineering",
+      "photo": "assets/images/departments/ece/faculty/murugesan-s.jpg"
+    }
+  ]
+}

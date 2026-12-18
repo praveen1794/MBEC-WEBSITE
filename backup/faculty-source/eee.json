@@ -1,0 +1,77 @@
+{
+    "department": " Electrical & Electronics",
+    "faculty": [
+        {
+            "aicte": "1-445273099",
+            "aufin": "2680491984",
+            "name": "VIJAYABASKAR P",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/EEE/VIJAYABASKAR.jpg"
+        },
+        {
+            "aicte": "1-47692410562",
+            "aufin": "2664181987",
+            "name": "ANANDHARAJA DURAISAMY",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/EEE/ANADHARAJA.png"
+        },
+        {
+            "aicte": "1-2955405046",
+            "aufin": "2627281977",
+            "name": "SURESHKUMAR R",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/EEE/SURESHKUMAR.jpg"
+        },
+        {
+            "aicte": "1-3614235910",
+            "aufin": "2626411986",
+            "name": "PANDIYAN S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ECE/PANDIYAN.jpg"
+        },
+        {
+            "aicte": "1-9314695631",
+            "aufin": "2672531990",
+            "name": "RAJESH BALUSAMY",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/EEE/RAJESH.jpg"
+        },
+        {
+            "aicte": "1-11309445702",
+            "aufin": "2687601995",
+            "name": "FARZANA B",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/EEE/FARZANA.jpg"
+        },
+        {
+            "aicte": "1-43371425891",
+            "aufin": "2674281994",
+            "name": "SUGANYA V",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/EEE/SUGANYA.jpg"
+        },
+        {
+            "aicte": "1-44722677734",
+            "aufin": "2683991999",
+            "name": "THIRUVENGADARAMANAN S P",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/EEE/THIRUVENGADARAMANAN.jpg"
+        },
+        {
+            "aicte": "1-44735841594",
+            "aufin": "2662091991",
+            "name": "KURALARASAN ARUMUGAM",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/EEE/KURALARASAN.jpg"
+        },
+        {
+            "aicte": "1-47938466672",
+            "aufin": "271449199",
+            "name": "JAYABARATHI J",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/EEE/JAYABHARATHI.jpg"
+        }
+         
+      
+    ]
+}

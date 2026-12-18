@@ -1,0 +1,79 @@
+{
+  "department": "General Engineering",
+  "slug": "general-engineering",
+  "page": "department-general-engineering.html",
+  "source_department_label": "General Engineering",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-43354693646",
+      "au_fin": "2643631998",
+      "name": "TAMILMOZHI R",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "General Engineering",
+      "photo": "assets/images/departments/general-engineering/faculty/tamilmozhi-r.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-445665367",
+      "au_fin": "2661421987",
+      "name": "MOHANRAJ G",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "General Engineering",
+      "photo": "assets/images/departments/general-engineering/faculty/mohanraj-g.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-4966481112",
+      "au_fin": "2699691993",
+      "name": "VANITHA C",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "General Engineering",
+      "photo": "assets/images/departments/general-engineering/faculty/vanitha-c.jpg"
+    },
+    {
+      "sno": 4,
+      "aicte_no": "1-445415561",
+      "au_fin": "2644201985",
+      "name": "ELAVARASAN ASOKAN",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "General Engineering",
+      "photo": "assets/images/departments/general-engineering/faculty/elavarasan-asokan.jpg"
+    },
+    {
+      "sno": 5,
+      "aicte_no": "1-44079577471",
+      "au_fin": "2635941995",
+      "name": "SHANMUGAPRIYA M",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "General Engineering",
+      "photo": "assets/images/departments/general-engineering/faculty/shanmugapriya-m.jpg"
+    },
+    {
+      "sno": 6,
+      "aicte_no": "1-47938466683",
+      "au_fin": "2776721994",
+      "name": "NATHIYA K",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "General Engineering",
+      "photo": "assets/images/departments/general-engineering/faculty/nathiya-k.jpg"
+    },
+    {
+      "sno": 7,
+      "aicte_no": "1-44739186307",
+      "au_fin": "2623531987",
+      "name": "ELAKKIYA S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "General Engineering",
+      "photo": "assets/images/departments/general-engineering/faculty/elakkiya-s.jpg"
+    }
+  ]
+}

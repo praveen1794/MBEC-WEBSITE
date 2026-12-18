@@ -1,0 +1,49 @@
+ {
+    "department": " AI & Data Science",
+    "faculty": [
+        {
+            "aicte": "1-3655456038",
+            "aufin": "2651791990",
+            "name": "DEVI D",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/AIDS/DEVI.jpg"
+        },
+        {
+            "aicte": "1-11309592274",
+            "aufin": "2675101992",
+            "name": "JEEVITHA P",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/AIDS/JEEVITHA.jpg"
+        },
+        {
+            "aicte": "1-44820272674",
+            "aufin": "2643851996",
+            "name": "DEEPA S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/AIDS/DEEPA.jpg"
+        },
+        {
+            "aicte": "1-44185008299",
+            "aufin": "2664351990",
+            "name": "PONMATHI M",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/AIDS/PONMATHI.jpg"
+        },
+        {
+            "aicte": "1-44122141524",
+            "aufin": "2650951993",
+            "name": "GEETHA P",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/AIDS/GEETHA.jpg"
+        },
+        {
+            "aicte": "1-44725165294",
+            "aufin": "2639861990",
+            "name": "GOMATHI A",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/AIDS/GOMATHI.jpg"
+        }
+         
+      
+    ]
+}

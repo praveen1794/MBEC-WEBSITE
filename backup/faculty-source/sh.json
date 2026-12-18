@@ -1,0 +1,125 @@
+{
+    "department": "Science & Humanities",
+    "faculty": [
+        {
+            "aicte": "1-750681144",
+            "aufin": "2675351980",
+            "name": "Mr. P. MARIYAPPAN",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/MARIYAPPAN.jpg"
+        },
+        {
+            "aicte": "1-1480965597",
+            "aufin": "2659791979",
+            "name": "Mr. P. PANDIYAN",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/PANDIYAN.jpg"
+        },
+        {
+            "aicte": "1-1480966287",
+            "aufin": "2647151977",
+            "name": "Mr.P. KALIDOSS",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/KALIDOS.jpg"
+        },
+        {
+            "aicte": "1-44721284816",
+            "aufin": "2622091998",
+            "name": "Mr. KANAGARAJ G",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/KANAGARAJ.jpg"
+        },
+        {
+            "aicte": "1-44719749878",
+            "aufin": "2634871994",
+            "name": "Dr.M. RUTHARA",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/RUTHRA.jpg"
+        },
+        {
+            "aicte": "1-11314851802",
+            "aufin": "2695631983",
+            "name": "Mrs.P. SHANMUGAPRIYA",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/SHANMUGAPRIYA.jpg"
+        },
+         {
+            "aicte": "1-7497735601",
+            "aufin": "2655221986",
+            "name": "Dr.T. CHANDRASEKARAN",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/CHANDRASEKAR.jpg"
+        },
+         {
+            "aicte": "1-3196357321",
+            "aufin": "2669481991",
+            "name": "Mrs.A. SUDHA",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/SUDHA.jpg"
+        },
+        {
+            "aicte": "1-47698778460",
+            "aufin": "2664061981",
+            "name": "Mr.R.RAJA",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/RAJA.jpg"
+        },
+        {
+            "aicte": "1-47698778452",
+            "aufin": "2646101985",
+            "name": "Dr. N. PRAKASH",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/PRAKASH.jpg"
+        },
+        {
+            "aicte": "1-44110625819",
+            "aufin": "2670621992",
+            "name": "Dr.K. SUDHAKAR",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/SUDHAKAR.jpg"
+        },
+        {
+            "aicte": "1-3203419921",
+            "aufin": "2667281990",
+            "name": "Mr. E. SASIKUMAR",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/SASI.jpg"
+        },
+        {
+            "aicte": "1-43372787451",
+            "aufin": "2640591987",
+            "name": "Mrs. M. SUGANTHI",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/SUGANTHI.jpg"
+        },
+        {
+            "aicte": "1-44744492921",
+            "aufin": "2653341999",
+            "name": "Ms. R. VISHNUPRIYA",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/VISHNUPRIYA.jpg"
+        },
+        {
+            "aicte": "1-47698778487",
+            "aufin": "2690101980",
+            "name": "Mr.S. VIGNESH",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/VIGNESH.jpg"
+        },
+        {
+            "aicte": "1-47692519891",
+            "aufin": "2637081982",
+            "name": "SIVAKUMAR K",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/SIVAKUMAR.jpg"
+        },
+        {
+            "aicte": "1-47698778494",
+            "aufin": "2649991985",
+            "name": "KANDEEPAN K",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/SH/KANDEEPAN.jpg"
+        }
+       
+    ]
+}

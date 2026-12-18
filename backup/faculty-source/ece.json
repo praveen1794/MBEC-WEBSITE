@@ -1,0 +1,70 @@
+{
+    "department": " Electronics & Communication",
+    "faculty": [
+        {
+            "aicte": "1-43371699760",
+            "aufin": "2619891996",
+            "name": "NIVETHA K",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ECE/NIVETHA.jpg"
+        },
+        {
+            "aicte": "1-1555823443",
+            "aufin": "2637781988",
+            "name": "REVATHI S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ECE/REVATHI.jpg"
+        },
+        {
+            "aicte": "1-4965091275",
+            "aufin": "2633031991",
+            "name": "ARTHI K",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ECE/AARTHI.jpg"
+        },
+        {
+            "aicte": "1-3614235910",
+            "aufin": "2626411986",
+            "name": "PANDIYAN S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ECE/PANDIYAN.jpg"
+        },
+        {
+            "aicte": "1-7446743215",
+            "aufin": "2615941982",
+            "name": "SARAVANAKUMAR P",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ECE/SARAVANAKUMAR.jpg"
+        },
+        {
+            "aicte": "1-43704191901",
+            "aufin": "2642071991",
+            "name": "DHIVYA R",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ECE/DHIVYA.jpg"
+        },
+        {
+            "aicte": "1-43371700173",
+            "aufin": "2683801998",
+            "name": "GOMATHI S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ECE/GOMATHI.jpg"
+        },
+        {
+            "aicte": "1-43371699572",
+            "aufin": "2626151993",
+            "name": "MAYEEL A",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ECE/MAYIL.jpg"
+        },
+        {
+            "aicte": "1-3552456706",
+            "aufin": "2627421991",
+            "name": "MURUGESAN S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ECE/MURUGESAN.jpg"
+        }
+         
+      
+    ]
+}

@@ -1,0 +1,199 @@
+{
+  "department": "Computer Science and Engineering",
+  "slug": "cse",
+  "page": "department-cse.html",
+  "source_department_label": "Computer Science & Engineering",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-11310740092",
+      "au_fin": "2690101980",
+      "name": "SASIKUMAR P",
+      "designation": "Associate Professor",
+      "role": "HOD",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/sasikumar-p.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-443769544",
+      "au_fin": "2620661983",
+      "name": "KHADIRKUMAR NALLATHAMBI",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/khadirkumar-nallathambi.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-43371121121",
+      "au_fin": "2637321993",
+      "name": "SUGANYA T",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/suganya-t.jpg"
+    },
+    {
+      "sno": 4,
+      "aicte_no": "1-43370989787",
+      "au_fin": "2625601995",
+      "name": "SRIDEVI JAYABALAN",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/sridevi-jayabalan.jpg"
+    },
+    {
+      "sno": 5,
+      "aicte_no": "1-44081833885",
+      "au_fin": "2661191999",
+      "name": "MONISHA BALU",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/monisha-balu.jpg"
+    },
+    {
+      "sno": 6,
+      "aicte_no": "1-44122141261",
+      "au_fin": "2645441992",
+      "name": "ABIRAMI NATARAJAN",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/abirami-natarajan.jpg"
+    },
+    {
+      "sno": 7,
+      "aicte_no": "1-44725166200",
+      "au_fin": "2680741993",
+      "name": "PUSHPALATHA A",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/pushpalatha-a.jpg"
+    },
+    {
+      "sno": 8,
+      "aicte_no": "1-44747042191",
+      "au_fin": "2626071993",
+      "name": "SARANYA R",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/saranya-r.jpg"
+    },
+    {
+      "sno": 9,
+      "aicte_no": "1-44813240345",
+      "au_fin": "2698201991",
+      "name": "SWETHA GOPAL",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/swetha-gopal.jpg"
+    },
+    {
+      "sno": 10,
+      "aicte_no": "1-44821184232",
+      "au_fin": "2693631985",
+      "name": "M R SHIFA BEGUM",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/m-r-shifa-begum.jpg"
+    },
+    {
+      "sno": 11,
+      "aicte_no": "1-44821183964",
+      "au_fin": "2697421994",
+      "name": "PRAVEENKUMAR G",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/praveenkumar-g.jpg"
+    },
+    {
+      "sno": 12,
+      "aicte_no": "1-4525772554",
+      "au_fin": "2650931992",
+      "name": "SANGEETHA P",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/sangeetha-p.jpg"
+    },
+    {
+      "sno": 13,
+      "aicte_no": "1-44748235281",
+      "au_fin": "2678691995",
+      "name": "PRIYANKA C",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/priyanka-c.jpg"
+    },
+    {
+      "sno": 14,
+      "aicte_no": "1-46647482843",
+      "au_fin": "2635781988",
+      "name": "SATHISHKUMAR S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/sathishkumar-s.jpg"
+    },
+    {
+      "sno": 15,
+      "aicte_no": "1-47081800433",
+      "au_fin": "2638681989",
+      "name": "SIBIYA ILANCHEZHIAN",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/sibiya-ilanchezhian.jpg"
+    },
+    {
+      "sno": 16,
+      "aicte_no": "1-47699499740",
+      "au_fin": "2653861994",
+      "name": "SARANYA M",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/saranya-m.jpg"
+    },
+    {
+      "sno": 17,
+      "aicte_no": "1-47698778573",
+      "au_fin": "2650471987",
+      "name": "VANAJA J",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/vanaja-j.jpg"
+    },
+    {
+      "sno": 18,
+      "aicte_no": "1-47701530952",
+      "au_fin": "2652711991",
+      "name": "SASIKALA BOOPATHI",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/sasikala-boopathi.jpg"
+    },
+    {
+      "sno": 19,
+      "aicte_no": "1-47699499732",
+      "au_fin": "2678851990",
+      "name": "RAMYA R",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Computer Science and Engineering",
+      "photo": "assets/images/departments/cse/faculty/ramya-r.jpg"
+    }
+  ]
+}

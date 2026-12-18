@@ -1,0 +1,49 @@
+{
+  "department": "M.E. VLSI Design",
+  "slug": "vlsi-design",
+  "page": "department-me-vlsi-design.html",
+  "source_department_label": "M.E. VLSI Engineering",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-3714476934",
+      "au_fin": "1-445273091",
+      "name": "Dr.SOMU K",
+      "designation": "Professor",
+      "role": "",
+      "department": "M.E. VLSI Design",
+      "photo": "assets/images/departments/vlsi-design/faculty/somu-k.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-443255163",
+      "au_fin": "2631811987",
+      "name": "SURESH V",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. VLSI Design",
+      "photo": "assets/images/departments/vlsi-design/faculty/suresh-v.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-43704191967",
+      "au_fin": "2659041986",
+      "name": "ASHA V.K",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. VLSI Design",
+      "photo": "assets/images/departments/vlsi-design/faculty/asha-v-k.jpg"
+    },
+    {
+      "sno": 4,
+      "aicte_no": "1-44722677416",
+      "au_fin": "2670441991",
+      "name": "ANANTHI M",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. VLSI Design",
+      "photo": "assets/images/departments/vlsi-design/faculty/ananthi-m.jpg"
+    }
+  ]
+}

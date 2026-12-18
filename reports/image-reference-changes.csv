@@ -1,0 +1,147 @@
+﻿file,reference type,original reference,new reference
+about.html,src/background,assets/images/campus/about-1.svg,assets/images/about/mbec-about-main-building-01.jpg
+about.html,portrait img (replaces initials),"<div class=""lc-photo"">KM<small>Photo to be added</small></div>",assets/images/about/mbec-about-chairman-01.jpg
+about.html,portrait img (replaces initials),"<div class=""lc-photo"">KP<small>Photo to be added</small></div>",assets/images/about/mbec-about-vice-chairman-01.jpg
+about.html,portrait img (replaces initials),"<div class=""lc-photo"">JS<small>Photo to be added</small></div>",assets/images/about/mbec-about-secretary-01.jpg
+about.html,portrait img (replaces initials),"<div class=""lc-photo"">SN<small>Photo to be added</small></div>",assets/images/about/mbec-about-treasurer-01.jpg
+about.html,portrait img (replaces initials),"<div class=""lc-photo"">PS<small>Photo to be added</small></div>",assets/images/about/mbec-about-principal-01.jpg
+about.html,portrait img (replaces initials),"<div class=""mc-avatar"">PS</div>",assets/images/about/mbec-about-principal-01.jpg
+about.html,page banner background,assets/images/campus/campus-1.svg,assets/images/banner/mbec-banner-campus-main-building-01.jpg
+academics.html,page banner background,assets/images/campus/campus-2.svg,assets/images/banner/mbec-banner-campus-main-building-buses-01.jpg
+admissions.html,page banner background,assets/images/campus/campus-2.svg,assets/images/banner/mbec-banner-campus-main-building-buses-01.jpg
+campus-life.html,gallery href,assets/images/gallery/gallery-1.svg,assets/images/activities/mbec-student-activities-01.jpg
+campus-life.html,gallery img src,assets/images/gallery/gallery-1.svg,assets/images/gallery/thumbs/mbec-student-activities-01-thumb.jpg
+campus-life.html,gallery href,assets/images/gallery/gallery-2.svg,assets/images/events/mbec-event-graduation-ceremony-01.jpg
+campus-life.html,gallery img src,assets/images/gallery/gallery-2.svg,assets/images/gallery/thumbs/mbec-event-graduation-ceremony-01-thumb.jpg
+campus-life.html,gallery href,assets/images/gallery/gallery-3.svg,assets/images/campus/mbec-campus-academic-block-03.jpg
+campus-life.html,gallery img src,assets/images/gallery/gallery-3.svg,assets/images/gallery/thumbs/mbec-campus-academic-block-03-thumb.jpg
+campus-life.html,gallery href,assets/images/gallery/gallery-4.svg,assets/images/laboratories/computer-lab/mbec-computer-lab-02.jpg
+campus-life.html,gallery img src,assets/images/gallery/gallery-4.svg,assets/images/gallery/thumbs/mbec-computer-lab-02-thumb.jpg
+campus-life.html,gallery href,assets/images/gallery/gallery-5.svg,assets/images/activities/mbec-student-activities-02.jpg
+campus-life.html,gallery img src,assets/images/gallery/gallery-5.svg,assets/images/gallery/thumbs/mbec-student-activities-02-thumb.jpg
+campus-life.html,gallery href,assets/images/gallery/gallery-6.svg,assets/images/facilities/auditorium/mbec-auditorium-seminar-hall-01.jpg
+campus-life.html,gallery img src,assets/images/gallery/gallery-6.svg,assets/images/gallery/thumbs/mbec-auditorium-seminar-hall-01-thumb.jpg
+campus-life.html,gallery href,assets/images/gallery/gallery-7.svg,assets/images/about/mbec-about-reception-lobby-01.jpg
+campus-life.html,gallery img src,assets/images/gallery/gallery-7.svg,assets/images/gallery/thumbs/mbec-about-reception-lobby-01-thumb.jpg
+campus-life.html,gallery href,assets/images/gallery/gallery-8.svg,assets/images/laboratories/chemistry-lab/mbec-chemistry-lab-02.jpg
+campus-life.html,gallery img src,assets/images/gallery/gallery-8.svg,assets/images/gallery/thumbs/mbec-chemistry-lab-02-thumb.jpg
+campus-life.html,src/background,assets/images/events/event-1.svg,assets/images/events/mbec-event-annual-day-2026-poster-01.jpg
+campus-life.html,src/background,assets/images/events/event-3.svg,assets/images/facilities/sports/mbec-sports-kabaddi-2026-01.jpg
+campus-life.html,page banner background,assets/images/campus/campus-2.svg,assets/images/banner/mbec-banner-campus-main-building-buses-01.jpg
+contact.html,page banner background,assets/images/campus/campus-1.svg,assets/images/banner/mbec-banner-campus-main-building-01.jpg
+department-civil.html,gallery href,assets/images/gallery/gallery-1.svg,assets/images/departments/civil/mbec-civil-strength-of-materials-lab-01.jpg
+department-civil.html,gallery img src,assets/images/gallery/gallery-1.svg,assets/images/gallery/thumbs/mbec-civil-strength-of-materials-lab-01-thumb.jpg
+department-civil.html,gallery href,assets/images/gallery/gallery-2.svg,assets/images/departments/civil/mbec-civil-graduation-day-01.jpg
+department-civil.html,gallery img src,assets/images/gallery/gallery-2.svg,assets/images/gallery/thumbs/mbec-civil-graduation-day-01-thumb.jpg
+department-civil.html,src/background,assets/images/departments/civil.svg,assets/images/banner/mbec-banner-civil-strength-of-materials-lab-01.jpg
+department-cse.html,gallery href,assets/images/gallery/gallery-1.svg,assets/images/departments/cse/mbec-cse-graduation-day-01.jpg
+department-cse.html,gallery img src,assets/images/gallery/gallery-1.svg,assets/images/gallery/thumbs/mbec-cse-graduation-day-01-thumb.jpg
+department-cse.html,src/background,assets/images/departments/cse.svg,assets/images/banner/mbec-banner-cse-graduation-day-01.jpg
+department-ece.html,gallery href,assets/images/gallery/gallery-1.svg,assets/images/departments/ece/mbec-ece-graduation-day-01.jpg
+department-ece.html,gallery img src,assets/images/gallery/gallery-1.svg,assets/images/gallery/thumbs/mbec-ece-graduation-day-01-thumb.jpg
+department-ece.html,src/background,assets/images/departments/ece.svg,assets/images/banner/mbec-banner-ece-graduation-day-01.jpg
+department-eee.html,gallery href,assets/images/gallery/gallery-1.svg,assets/images/departments/eee/mbec-eee-electrical-machines-lab-01.jpg
+department-eee.html,gallery img src,assets/images/gallery/gallery-1.svg,assets/images/gallery/thumbs/mbec-eee-electrical-machines-lab-01-thumb.jpg
+department-eee.html,gallery href,assets/images/gallery/gallery-2.svg,assets/images/departments/eee/mbec-eee-electrical-machines-lab-04.jpg
+department-eee.html,gallery img src,assets/images/gallery/gallery-2.svg,assets/images/gallery/thumbs/mbec-eee-electrical-machines-lab-04-thumb.jpg
+department-eee.html,gallery href,assets/images/gallery/gallery-3.svg,assets/images/departments/eee/mbec-eee-electrical-machines-lab-05.jpg
+department-eee.html,gallery img src,assets/images/gallery/gallery-3.svg,assets/images/gallery/thumbs/mbec-eee-electrical-machines-lab-05-thumb.jpg
+department-eee.html,gallery href,assets/images/gallery/gallery-4.svg,assets/images/departments/eee/mbec-eee-graduation-day-01.jpg
+department-eee.html,gallery img src,assets/images/gallery/gallery-4.svg,assets/images/gallery/thumbs/mbec-eee-graduation-day-01-thumb.jpg
+department-eee.html,src/background,assets/images/departments/eee.svg,assets/images/banner/mbec-banner-eee-electrical-machines-lab-02.jpg
+department-mech.html,gallery href,assets/images/gallery/gallery-1.svg,assets/images/departments/mechanical/mbec-mechanical-gear-hobbing-machine-01.jpg
+department-mech.html,gallery img src,assets/images/gallery/gallery-1.svg,assets/images/gallery/thumbs/mbec-mechanical-gear-hobbing-machine-01-thumb.jpg
+department-mech.html,gallery href,assets/images/gallery/gallery-2.svg,assets/images/departments/mechanical/mbec-mechanical-welding-workshop-01.jpg
+department-mech.html,gallery img src,assets/images/gallery/gallery-2.svg,assets/images/gallery/thumbs/mbec-mechanical-welding-workshop-01-thumb.jpg
+department-mech.html,gallery href,assets/images/gallery/gallery-3.svg,assets/images/departments/mechanical/mbec-mechanical-symposium-fame22-01.jpg
+department-mech.html,gallery img src,assets/images/gallery/gallery-3.svg,assets/images/gallery/thumbs/mbec-mechanical-symposium-fame22-01-thumb.jpg
+department-mech.html,gallery href,assets/images/gallery/gallery-4.svg,assets/images/departments/mechanical/mbec-mechanical-industrial-visit-01.jpg
+department-mech.html,gallery img src,assets/images/gallery/gallery-4.svg,assets/images/gallery/thumbs/mbec-mechanical-industrial-visit-01-thumb.jpg
+department-mech.html,src/background,assets/images/departments/mech.svg,assets/images/banner/mbec-banner-mechanical-manufacturing-lab-01.jpg
+departments.html,src/background,assets/images/departments/eee.svg,assets/images/departments/eee/mbec-eee-electrical-machines-lab-02.jpg
+departments.html,src/background,assets/images/departments/mech.svg,assets/images/departments/mechanical/mbec-mechanical-manufacturing-lab-01.jpg
+departments.html,src/background,assets/images/departments/civil.svg,assets/images/departments/civil/mbec-civil-strength-of-materials-lab-01.jpg
+departments.html,src/background,assets/images/departments/cse.svg,assets/images/departments/cse/mbec-cse-graduation-day-01.jpg
+departments.html,src/background,assets/images/departments/ece.svg,assets/images/departments/ece/mbec-ece-graduation-day-01.jpg
+departments.html,page banner background,assets/images/campus/campus-3.svg,assets/images/banner/mbec-banner-campus-main-building-02.jpg
+facilities.html,src/background,assets/images/facilities/library.svg,assets/images/facilities/library/mbec-library-reading-hall-02.jpg
+facilities.html,src/background,assets/images/facilities/laboratories.svg,assets/images/laboratories/electronics-lab/mbec-electronics-lab-02.jpg
+facilities.html,src/background,assets/images/facilities/hostel.svg,assets/images/facilities/hostel/mbec-hostel-room-02.jpg
+facilities.html,src/background,assets/images/facilities/transport.svg,assets/images/facilities/transport/mbec-transport-bus-shed-01.jpg
+facilities.html,src/background,assets/images/facilities/sports.svg,assets/images/facilities/sports/mbec-sports-ground-01.jpg
+facilities.html,page banner background,assets/images/campus/campus-3.svg,assets/images/banner/mbec-banner-campus-main-building-02.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-1.svg,assets/images/campus/mbec-campus-entrance-arch-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-1.svg,assets/images/gallery/thumbs/mbec-campus-entrance-arch-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-2.svg,assets/images/events/mbec-event-award-ceremony-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-2.svg,assets/images/gallery/thumbs/mbec-event-award-ceremony-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-3.svg,assets/images/campus/mbec-campus-main-building-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-3.svg,assets/images/gallery/thumbs/mbec-campus-main-building-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-4.svg,assets/images/departments/eee/mbec-eee-electrical-machines-lab-03.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-4.svg,assets/images/gallery/thumbs/mbec-eee-electrical-machines-lab-03-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-5.svg,assets/images/events/mbec-event-republic-day-2026-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-5.svg,assets/images/gallery/thumbs/mbec-event-republic-day-2026-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-6.svg,assets/images/campus/mbec-campus-academic-block-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-6.svg,assets/images/gallery/thumbs/mbec-campus-academic-block-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-7.svg,assets/images/facilities/sports/mbec-sports-ground-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-7.svg,assets/images/gallery/thumbs/mbec-sports-ground-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-8.svg,assets/images/departments/mechanical/mbec-mechanical-gear-hobbing-machine-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-8.svg,assets/images/gallery/thumbs/mbec-mechanical-gear-hobbing-machine-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-1.svg,assets/images/campus/mbec-campus-namma-mbec-sign-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-1.svg,assets/images/gallery/thumbs/mbec-campus-namma-mbec-sign-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-2.svg,assets/images/events/mbec-event-education-partnership-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-2.svg,assets/images/gallery/thumbs/mbec-event-education-partnership-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-3.svg,assets/images/campus/mbec-campus-building-04.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-3.svg,assets/images/gallery/thumbs/mbec-campus-building-04-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-4.svg,assets/images/departments/mechanical/mbec-mechanical-welding-workshop-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-4.svg,assets/images/gallery/thumbs/mbec-mechanical-welding-workshop-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-5.svg,assets/images/events/mbec-event-graduation-ceremony-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-5.svg,assets/images/gallery/thumbs/mbec-event-graduation-ceremony-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-6.svg,assets/images/campus/mbec-campus-aerial-view-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-6.svg,assets/images/gallery/thumbs/mbec-campus-aerial-view-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-7.svg,assets/images/facilities/sports/mbec-sports-kabaddi-2026-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-7.svg,assets/images/gallery/thumbs/mbec-sports-kabaddi-2026-01-thumb.jpg
+gallery.html,gallery href,assets/images/gallery/gallery-8.svg,assets/images/laboratories/physics-lab/mbec-physics-lab-01.jpg
+gallery.html,gallery img src,assets/images/gallery/gallery-8.svg,assets/images/gallery/thumbs/mbec-physics-lab-01-thumb.jpg
+gallery.html,page banner background,assets/images/campus/campus-1.svg,assets/images/banner/mbec-banner-campus-main-building-01.jpg
+index.html,gallery href,assets/images/gallery/gallery-1.svg,assets/images/campus/mbec-campus-entrance-arch-01.jpg
+index.html,gallery img src,assets/images/gallery/gallery-1.svg,assets/images/gallery/thumbs/mbec-campus-entrance-arch-01-thumb.jpg
+index.html,gallery href,assets/images/gallery/gallery-2.svg,assets/images/events/mbec-event-award-ceremony-01.jpg
+index.html,gallery img src,assets/images/gallery/gallery-2.svg,assets/images/gallery/thumbs/mbec-event-award-ceremony-01-thumb.jpg
+index.html,gallery href,assets/images/gallery/gallery-3.svg,assets/images/campus/mbec-campus-main-building-02.jpg
+index.html,gallery img src,assets/images/gallery/gallery-3.svg,assets/images/gallery/thumbs/mbec-campus-main-building-02-thumb.jpg
+index.html,gallery href,assets/images/gallery/gallery-4.svg,assets/images/departments/mechanical/mbec-mechanical-manufacturing-lab-01.jpg
+index.html,gallery img src,assets/images/gallery/gallery-4.svg,assets/images/gallery/thumbs/mbec-mechanical-manufacturing-lab-01-thumb.jpg
+index.html,gallery href,assets/images/gallery/gallery-5.svg,assets/images/events/mbec-event-republic-day-2026-01.jpg
+index.html,gallery img src,assets/images/gallery/gallery-5.svg,assets/images/gallery/thumbs/mbec-event-republic-day-2026-01-thumb.jpg
+index.html,gallery href,assets/images/gallery/gallery-6.svg,assets/images/campus/mbec-campus-academic-block-02.jpg
+index.html,gallery img src,assets/images/gallery/gallery-6.svg,assets/images/gallery/thumbs/mbec-campus-academic-block-02-thumb.jpg
+index.html,gallery href,assets/images/gallery/gallery-7.svg,assets/images/campus/mbec-campus-main-building-03.jpg
+index.html,gallery img src,assets/images/gallery/gallery-7.svg,assets/images/gallery/thumbs/mbec-campus-main-building-03-thumb.jpg
+index.html,gallery href,assets/images/gallery/gallery-8.svg,assets/images/laboratories/chemistry-lab/mbec-chemistry-lab-01.jpg
+index.html,gallery img src,assets/images/gallery/gallery-8.svg,assets/images/gallery/thumbs/mbec-chemistry-lab-01-thumb.jpg
+index.html,src/background,assets/images/campus/campus-1.svg,assets/images/banner/mbec-banner-campus-main-building-01.jpg
+index.html,src/background,assets/images/campus/campus-2.svg,assets/images/banner/mbec-banner-campus-main-building-buses-01.jpg
+index.html,src/background,assets/images/campus/campus-3.svg,assets/images/banner/mbec-banner-campus-entrance-gate-01.jpg
+index.html,src/background,assets/images/campus/about-1.svg,assets/images/about/mbec-about-main-building-01.jpg
+index.html,src/background,assets/images/campus/about-2.svg,assets/images/laboratories/computer-lab/mbec-computer-lab-01.jpg
+index.html,src/background,assets/images/departments/eee.svg,assets/images/departments/eee/mbec-eee-electrical-machines-lab-02.jpg
+index.html,src/background,assets/images/departments/mech.svg,assets/images/departments/mechanical/mbec-mechanical-manufacturing-lab-01.jpg
+index.html,src/background,assets/images/departments/civil.svg,assets/images/departments/civil/mbec-civil-strength-of-materials-lab-01.jpg
+index.html,src/background,assets/images/facilities/library.svg,assets/images/facilities/library/mbec-library-reading-hall-01.jpg
+index.html,src/background,assets/images/facilities/laboratories.svg,assets/images/laboratories/electronics-lab/mbec-electronics-lab-01.jpg
+index.html,src/background,assets/images/facilities/hostel.svg,assets/images/facilities/hostel/mbec-hostel-room-01.jpg
+index.html,src/background,assets/images/facilities/transport.svg,assets/images/facilities/transport/mbec-transport-buses-01.jpg
+index.html,src/background,assets/images/facilities/sports.svg,assets/images/facilities/sports/mbec-sports-ground-01.jpg
+index.html,src/background,assets/images/departments/cse.svg,assets/images/departments/cse/mbec-cse-graduation-day-01.jpg
+index.html,src/background,assets/images/departments/ece.svg,assets/images/departments/ece/mbec-ece-graduation-day-01.jpg
+index.html,src/background,assets/images/events/event-1.svg,assets/images/events/mbec-event-annual-day-2026-poster-01.jpg
+iqac.html,page banner background,assets/images/campus/campus-1.svg,assets/images/banner/mbec-banner-campus-main-building-01.jpg
+mandatory-disclosure.html,page banner background,assets/images/campus/campus-3.svg,assets/images/banner/mbec-banner-campus-main-building-02.jpg
+naac.html,page banner background,assets/images/campus/campus-2.svg,assets/images/banner/mbec-banner-campus-main-building-buses-01.jpg
+news.html,src/background,assets/images/events/event-1.svg,assets/images/events/mbec-event-annual-day-2026-poster-01.jpg
+news.html,src/background,assets/images/events/event-3.svg,assets/images/facilities/sports/mbec-sports-kabaddi-2026-01.jpg
+news.html,page banner background,assets/images/campus/campus-2.svg,assets/images/banner/mbec-banner-campus-main-building-buses-01.jpg
+placement.html,src/background,assets/images/campus/about-2.svg,assets/images/placement/mbec-placement-placed-students-2025-01.jpg
+placement.html,page banner background,assets/images/campus/campus-1.svg,assets/images/banner/mbec-banner-campus-main-building-01.jpg
+research.html,page banner background,assets/images/campus/campus-3.svg,assets/images/banner/mbec-banner-campus-main-building-02.jpg
+css/components.css,CSS background-image,../assets/images/campus/campus-3.svg,../assets/images/banner/mbec-banner-campus-aerial-view-01.jpg

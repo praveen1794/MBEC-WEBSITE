@@ -1,0 +1,13 @@
+{
+  "slug": "mba",
+  "short": "MBA",
+  "name": "Master of Business Administration (MBA)",
+  "degree": "MBA",
+  "level": "PG",
+  "duration": "2 years",
+  "page": "department-mba.html",
+  "icon": "fa-briefcase",
+  "faculty_file": "data/faculty/mba.json",
+  "photo": "assets/images/campus/mbec-campus-academic-block-02.jpg",
+  "summary": "Postgraduate programme in management and business administration."
+}

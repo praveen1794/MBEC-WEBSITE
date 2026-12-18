@@ -1,0 +1,59 @@
+{
+  "department": "Civil Engineering",
+  "slug": "civil",
+  "page": "department-civil.html",
+  "source_department_label": "Civil Engineering",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-44115533955",
+      "au_fin": "2612981992",
+      "name": "Dr.SELVAKUMAR S",
+      "designation": "Assistant Professor",
+      "role": "HOD",
+      "department": "Civil Engineering",
+      "photo": "assets/images/departments/civil/faculty/selvakumar-s.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-43699670492",
+      "au_fin": "2697481988",
+      "name": "SABARIGIRINATHAN DHANASEKARAN",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Civil Engineering",
+      "photo": "assets/images/departments/civil/faculty/sabarigirinathan-dhanasekaran.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-44526252295",
+      "au_fin": "2633631996",
+      "name": "ANUSUYA M",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Civil Engineering",
+      "photo": "assets/images/departments/civil/faculty/anusuya-m.jpg"
+    },
+    {
+      "sno": 4,
+      "aicte_no": "1-44726825944",
+      "au_fin": "2677652000",
+      "name": "HEMAMALINE PA",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Civil Engineering",
+      "photo": "assets/images/departments/civil/faculty/hemamaline-pa.jpg"
+    },
+    {
+      "sno": 5,
+      "aicte_no": "1-43371699412",
+      "au_fin": "2649951996",
+      "name": "KALAIVANI CHINNADURAI",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Civil Engineering",
+      "photo": "assets/images/departments/civil/faculty/kalaivani-chinnadurai.jpg"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+    "department": "M.E. Power Systems Engineering",
+    "faculty": [
+        {
+            "aicte": "1-10576386091",
+            "aufin": "2613841985",
+            "name": "SUMAN M",
+            "designation": "Associate Professor",
+            "photo": "assets/faculty/ME-POWER/SUMAN.jpg"
+        },
+        {
+            "aicte": "1-1474459935",
+            "aufin": "2682081985",
+            "name": "VASANTH M",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-POWER/VASANTH.jpg"
+        },
+        {
+            "aicte": "1-4535075514",
+            "aufin": "2626001989",
+            "name": "GOMATHI S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-POWER/GOMATHI.jpg"
+        },
+        {
+            "aicte": "1-43698854368",
+            "aufin": "2691471985",
+            "name": "HARITHA S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/ME-POWER/HARITHA.jpg"
+        }
+        
+         
+      
+    ]
+}

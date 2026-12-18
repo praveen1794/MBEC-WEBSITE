@@ -1,0 +1,49 @@
+{
+  "department": "M.E. Structural Engineering",
+  "slug": "structural-engineering",
+  "page": "department-me-structural-engineering.html",
+  "source_department_label": "M.E. Structural Engineering",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-3714476934",
+      "au_fin": "2695591990",
+      "name": "Dr.YOGANANTHAM CHINNASAMY",
+      "designation": "Associate Professor",
+      "role": "",
+      "department": "M.E. Structural Engineering",
+      "photo": "assets/images/departments/structural-engineering/faculty/yoganantham-chinnasamy.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-2495949534",
+      "au_fin": "2667951989",
+      "name": "ASHOK PONNUVEL",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. Structural Engineering",
+      "photo": "assets/images/departments/structural-engineering/faculty/ashok-ponnuvel.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-47948714272",
+      "au_fin": "2777041992",
+      "name": "RAM KUMAR R",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. Structural Engineering",
+      "photo": "assets/images/departments/structural-engineering/faculty/ram-kumar-r.jpg"
+    },
+    {
+      "sno": 4,
+      "aicte_no": "1-9504966942",
+      "au_fin": "2795951996",
+      "name": "SANKAR S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "M.E. Structural Engineering",
+      "photo": "assets/images/departments/structural-engineering/faculty/sankar-s.jpg"
+    }
+  ]
+}

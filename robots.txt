@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /_build/
+Sitemap: https://mbec.ac.in/sitemap.xml

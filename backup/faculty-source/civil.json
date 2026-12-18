@@ -1,0 +1,43 @@
+{
+    "department": "Civil Engineering",
+    "faculty": [
+        {
+            "aicte": "1-43699670492",
+            "aufin": "2697481988",
+            "name": "SABARIGIRINATHAN DHANASEKARAN",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/CIVIL/SABARI.jpg"
+        },
+        {
+            "aicte": "1-44526252295",
+            "aufin": "2633631996",
+            "name": "ANUSUYA M",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/CIVIL/ANUSHIYA.jpg"
+        },
+        {
+            "aicte": "1-44726825944",
+            "aufin": "2677652000",
+            "name": "HEMAMALINE PA",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/CIVIL/HEMAMALANI.jpg"
+        },
+        {
+            "aicte": "1-44115533955",
+            "aufin": "2612981992",
+            "name": "Dr.SELVAKUMAR S",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/CIVIL/SELVAKUMAR.jpg"
+        },
+        {
+            "aicte": "1-43371699412",
+            "aufin": "2649951996",
+            "name": "KALAIVANI CHINNADURAI",
+            "designation": "Assistant Professor",
+            "photo": "assets/faculty/CIVIL/KALAIVANI.jpg"
+        }
+        
+         
+      
+    ]
+}

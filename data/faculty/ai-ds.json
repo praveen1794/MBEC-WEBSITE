@@ -1,0 +1,69 @@
+{
+  "department": "Artificial Intelligence and Data Science",
+  "slug": "ai-ds",
+  "page": "department-aids.html",
+  "source_department_label": " AI & Data Science",
+  "last_updated": "2026-12-17",
+  "faculty": [
+    {
+      "sno": 1,
+      "aicte_no": "1-3655456038",
+      "au_fin": "2651791990",
+      "name": "DEVI D",
+      "designation": "Assistant Professor",
+      "role": "HOD",
+      "department": "Artificial Intelligence and Data Science",
+      "photo": "assets/images/departments/ai-ds/faculty/devi-d.jpg"
+    },
+    {
+      "sno": 2,
+      "aicte_no": "1-11309592274",
+      "au_fin": "2675101992",
+      "name": "JEEVITHA P",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Artificial Intelligence and Data Science",
+      "photo": "assets/images/departments/ai-ds/faculty/jeevitha-p.jpg"
+    },
+    {
+      "sno": 3,
+      "aicte_no": "1-44820272674",
+      "au_fin": "2643851996",
+      "name": "DEEPA S",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Artificial Intelligence and Data Science",
+      "photo": "assets/images/departments/ai-ds/faculty/deepa-s.jpg"
+    },
+    {
+      "sno": 4,
+      "aicte_no": "1-44185008299",
+      "au_fin": "2664351990",
+      "name": "PONMATHI M",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Artificial Intelligence and Data Science",
+      "photo": "assets/images/departments/ai-ds/faculty/ponmathi-m.jpg"
+    },
+    {
+      "sno": 5,
+      "aicte_no": "1-44122141524",
+      "au_fin": "2650951993",
+      "name": "GEETHA P",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Artificial Intelligence and Data Science",
+      "photo": "assets/images/departments/ai-ds/faculty/geetha-p.jpg"
+    },
+    {
+      "sno": 6,
+      "aicte_no": "1-44725165294",
+      "au_fin": "2639861990",
+      "name": "GOMATHI A",
+      "designation": "Assistant Professor",
+      "role": "",
+      "department": "Artificial Intelligence and Data Science",
+      "photo": "assets/images/departments/ai-ds/faculty/gomathi-a.jpg"
+    }
+  ]
+}
